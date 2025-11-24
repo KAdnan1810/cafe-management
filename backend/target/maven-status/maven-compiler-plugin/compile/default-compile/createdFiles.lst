@@ -1,0 +1,17 @@
+com\cafe\controller\OrderController.class
+com\cafe\controller\CartController.class
+com\cafe\entity\Food.class
+com\cafe\dto\OrderRequest.class
+com\cafe\controller\FoodController.class
+com\cafe\entity\CartItem.class
+com\cafe\controller\CustomerController.class
+com\cafe\dto\LoginRequest.class
+com\cafe\repository\CartItemRepository.class
+com\cafe\repository\CustomerRepository.class
+com\cafe\entity\Customer.class
+com\cafe\repository\OrderFoodRepository.class
+com\cafe\controller\AuthController.class
+com\cafe\repository\FoodRepository.class
+com\cafe\CafeManagementApplication.class
+com\cafe\entity\OrderFood.class
+com\cafe\dto\CartRequest.class
